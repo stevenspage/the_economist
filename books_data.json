@@ -1,6 +1,6 @@
 {
-  "generated_time": "2026-12-17 20:52:51",
-  "total_files": 194,
+  "generated_time": "2026-12-18 20:54:27",
+  "total_files": 198,
   "files": [
     {
       "name": "README.md",
@@ -1165,6 +1165,30 @@
       "download_url": "https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.12/TheEconomist.2026.12.12.pdf",
       "path": "01_economist/te_2026.12.12/TheEconomist.2026.12.12.pdf",
       "size": 8568649
+    },
+    {
+      "name": "README.md",
+      "download_url": "https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.19/README.md",
+      "path": "01_economist/te_2026.12.19/README.md",
+      "size": 1137
+    },
+    {
+      "name": "TheEconomist.2026.12.19.epub",
+      "download_url": "https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.19/TheEconomist.2026.12.19.epub",
+      "path": "01_economist/te_2026.12.19/TheEconomist.2026.12.19.epub",
+      "size": 9356439
+    },
+    {
+      "name": "TheEconomist.2026.12.19.mobi",
+      "download_url": "https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.19/TheEconomist.2026.12.19.mobi",
+      "path": "01_economist/te_2026.12.19/TheEconomist.2026.12.19.mobi",
+      "size": 10976912
+    },
+    {
+      "name": "TheEconomist.2026.12.19.pdf",
+      "download_url": "https://raw.githubusercontent.com/hehonghui/awesome-english-ebooks/master/01_economist/te_2026.12.19/TheEconomist.2026.12.19.pdf",
+      "path": "01_economist/te_2026.12.19/TheEconomist.2026.12.19.pdf",
+      "size": 12410274
     }
   ]
 }
